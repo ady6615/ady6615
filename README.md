@@ -1,6 +1,6 @@
 # 👋 Hey, I'm Advait Patil
 
-### 💻 Computer Engineering Graduate | Software Developer | AI/ML Enthusiast | 3D Artist.
+### 💻 Computer Engineering Graduate | Software Developer | AI/ML Enthusiast | 3D Artist
 
 I like building things that combine **software, AI, audio, graphics, and interactive experiences**.
 
